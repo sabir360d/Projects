@@ -1,0 +1,33 @@
+The STEPS below will help you STAGE, COMMIT & PUSH code to GitHub from your local PC:
+=====================================================================================
+STEP 1: Update "User Name"
+$git config --global user.name “mike mill”
+
+STEP 2: Update "User Email"
+$git config --global user.email “sabir.hussain@comcast.com”
+
+NOTE: If you omit "--global" the updates will only take place locally and not in other connected repositories
+
+STEP 3: If you local repository on your PC is not initialized then follow this step. Otherwise, skip to next STEP
+$git init
+
+STEP 4: Check on available files in your repot
+$git status
+
+STEP 5: Stage code/docs/files 
+$git add .
+
+STEP 6: Save your work
+$commit –m “version 1”
+
+STEP 7:
+Go to "GIT LAB #2" and configure SSH Keys. Then go to STEP 8
+
+STEP 8: Check the name of your branch it should be "master"
+$git branch
+
+STEP 9: ADD REMOTE REPO (GITHUB)
+$git remote add origin git@github.com:SufiNadeem/CodeRS.git (use the SSH path to your account)
+
+STEP 10: Push code from Local PC  => GitHub (Remote Repository)
+git push -u origin master
